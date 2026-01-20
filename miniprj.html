@@ -13,23 +13,27 @@
     padding: 0;
     box-sizing: border-box;
     }
+    
     header {
         display: flex;
         justify-content: space-around;
         padding: 15px;
     }
+
     header a{
         text-decoration: none;
         color: black;
         font-family: Arial, Helvetica, sans-serif;
         margin: 50px 15px;
     }
+
     header h1 {
         color: #E76F51;
         font-weight: lighter;
         font-size: 25px;
         font-family: "Playfair", serif;
     }
+
      button {
         background-color: #E76F51;
         color: white;
@@ -38,23 +42,36 @@
         border-radius: 25px;
         cursor: pointer;
     }
+
     .hero {
+        height: 80vh;
         background: 
         linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
         url("./361bd1d27b5653a70677cfbf87b482bf1029e145.png") center / cover no-repeat;        padding: 200px;
         color: white;
         text-align: center;
     }
+
     .hero h1 {
         font-family: "Playfair", serif;
         font-size: 45px;
         align-items: center;
     }
+
     .hero p {
         margin: 15px 350px;
         font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         text-align: center;
     }
+
+    .fontmenu {
+        font-family: 'Playfair',serif;
+        color: #E76F51;
+        text-align: center;
+        background-color: #FFF8F0;
+        margin-top: 10px;
+    }
+
     .menu {
         display: flex;
         justify-content: center;
@@ -63,38 +80,127 @@
         flex-wrap: wrap;
         background-color: #FFF8F0;
     }
-    .fontmenu {
-        font-family: 'Playfair',serif;
-        color: #E76F51;
-        text-align: center;
-        background-color: #FFF8F0;
 
-    }
-    .menu img {
-        width: 250px;
-        height: 170px;
-        border-top-left-radius: 10px;
-        border-top-right-radius: 10px;
-        
-    }
-    .menu h3, p{
-        text-align: left;
-        margin-left: 10px;
-        
-    }
-    .menu p{
-        margin-right: -170px;
-        font-family: Arial, Helvetica, sans-serif;
-        color: gray;
-    }
-    .price {
-        color: #ff321c;
-        font-family:Arial, Helvetica, sans-serif;
-        padding: 10px 0;
-    }
     .menu div {
         background-color: #ffffff;
         border-radius: 20px;
+        width: 250px;
+        overflow: hidden;
+        padding-bottom: 10px;
+    }
+
+    .menu img {
+        width: 250px;
+        height: 170px;
+        object-fit: cover;
+    }
+
+    .menu h3, .menu p {
+        text-align: left;
+        padding: 0 12px;
+        margin: 5px 0;
+    }
+
+    .menu p {
+        font-family: Arial, Helvetica, sans-serif;
+        color: gray;
+        font-size: 15px;
+        margin: 10px 0;
+    }
+
+    .price {
+        color: #ff321c;
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 10px 12px;
+    }
+
+    .thucdon {
+        background-color: #FFF8F0;
+    }
+    .container {
+        max-width: 1000px;
+        margin: 60px auto;
+        text-align: center;
+    }
+
+    .section-title {
+        font-family: 'Playfair', serif;
+        color: #E76F51;
+        margin-bottom: 30px;
+    }
+
+    .menu-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        justify-content: center; 
+    }
+
+    .menu-item {
+        width: 300px;  
+        background: white;
+        padding: 14px 20px;
+        border-radius: 12px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        transition: 0.25s ease;
+    }
+
+    .menu-item:hover {
+        transform: scale(1.05);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .menu-item span:last-child {
+        color: #E76F51;
+        font-weight: 600;
+    }
+
+    .footer-container {
+        width: 1200px;
+        margin: auto;
+        display: flex;
+        gap: 40px;
+    }
+
+    footer {
+      background: #3C2F2F;
+      color: white;
+      padding: 60px 0 30px;
+    }
+
+    .footer-col {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .footer-col h4 {
+      color: #E76F51;
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+    .footer-col p{
+        font-family: Arial, Helvetica, sans-serif;
+        color: rgba(214, 214, 214, 0.808);
+        font-size: 12px;
+    }
+    .footer-bottom {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 14px;
+      opacity: 0.7;
+    }
+    hr {
+      width: 80%;
+      background-color: rgba(99, 96, 91, 0.548);
+      display: flex;
+      justify-content: center;
+      margin: 30px auto; 
     }
 </style>
 <body>
@@ -134,5 +240,50 @@
             <p>Nước dùng ninh 12 tiếng, thịt bò tươi tái lăn, bánh phở dai mềm.</p>
         </div>
     </section>
+
+    <section class="thucdon">
+    <div class="container">
+        <h1 class="section-title">Thực Đơn</h1>
+        <div class="menu-list">
+        <div class="menu-item"><span>Bún chả thường</span><span>75.000đ</span></div>
+        <div class="menu-item"><span>Bún chả đặc biệt</span><span>95.000đ</span></div>
+        <div class="menu-item"><span>Phở bò tái</span><span>85.000đ</span></div>
+        <div class="menu-item"><span>Phở gà</span><span>80.000đ</span></div>
+        <div class="menu-item"><span>Nem Hà Nội</span><span>60.000đ</span></div>
+        <div class="menu-item"><span>Trà đá</span><span>10.000đ</span></div>
+        <div class="menu-item"><span>Coca / Pepsi</span><span>20.000đ</span></div>
+        <div class="menu-item"><span>Bia hơi Hà Nội</span><span>25.000đ</span></div>
+        </div>
+    </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+            <h4>Bún Chả Hà Nội</h4>
+            <p>Hương vị truyền thống hơn 30 năm.</p>
+            <p>Không gian ấm cúng – phục vụ tận tình.</p>
+            </div>
+
+            <div class="footer-col">
+            <h4>Giờ mở cửa</h4>
+            <p>Thứ 2 – Thứ 7: 10:00 – 21:00</p>
+            <p>Chủ nhật: 10:00 – 20:00</p>
+            </div>
+
+            <div class="footer-col">
+            <h4>Liên hệ</h4>
+            <p>📍 12 Hàng Mành, Hoàn Kiếm, Hà Nội</p>
+            <p>☎️ 024 3825 1234</p>
+            <p>📱 0988 888 888</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <hr>
+            <br>
+            © 2025 Bún Chả Hà Nội – Mini Project
+        </div>
+    </footer>
 </body>
 </html>
